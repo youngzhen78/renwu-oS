@@ -1,8 +1,10 @@
 import type { ASRProvider } from './types'
 import { mockProvider } from './mockProvider'
+import { xfyunIfasrProvider } from './xfyunIfasrProvider'
 
 const providers: Record<string, ASRProvider> = {
   mock: mockProvider,
+  xfyun: xfyunIfasrProvider,
 }
 
 export function getASRProvider(): ASRProvider {
